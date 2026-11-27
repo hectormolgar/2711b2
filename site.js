@@ -60,3 +60,27 @@ if (sizeRange && timeRange) {
   timeRange.addEventListener("input", updateEstimate);
   updateEstimate();
 }
+
+const contactForm = document.querySelector("#contact-form");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const formData = new FormData(contactForm);
+    const subject = `Contacto web: ${formData.get("topic")}`;
+    const body = [
+      `Nombre: ${formData.get("name")}`,
+      `Correo: ${formData.get("email")}`,
+      `Motivo: ${formData.get("topic")}`,
+      "",
+      "Mensaje:",
+      formData.get("message"),
+    ].join("\n");
+    const mailto = `mailto:h.molina@ufv.es?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    document.querySelector("#form-status").textContent =
+      "Si no se abre tu aplicación de correo, escribe a h.molina@ufv.es.";
+    window.location.href = mailto;
+  });
+}
