@@ -20,7 +20,16 @@
       <a class="brand" href="index.html" aria-label="Materia, página de inicio"><span class="brand-mark" aria-hidden="true">m</span> materia</a>
       <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
       <div class="nav-links" id="nav-links">
-        <a href="#tecnologias" aria-current="location">Tecnologías</a>
+        <details class="nav-dropdown">
+          <summary>Tecnologías</summary>
+          <div class="nav-dropdown-menu">
+            <a href="#tecnologias">Ver las cuatro tecnologías</a>
+            <a href="fdm.html">FDM / FFF</a>
+            <a href="resina.html">Resina SLA / DLP</a>
+            <a href="sls.html">SLS</a>
+            <a href="metal.html">Metal LPBF</a>
+          </div>
+        </details>
         <a href="#impacto">Aplicaciones</a>
         <a href="#calculadora">Calculadora</a>
         <a class="button nav-cta" href="#tecnologias">Explorar guía <span class="arrow" aria-hidden="true">↗</span></a>
