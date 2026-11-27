@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Conoce FDM y FFF: cómo funciona la extrusión de filamento, materiales habituales, ventajas y aplicaciones.">
+  <title>FDM / FFF — Materia, guía de impresión 3D</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Navegación principal">
+      <a class="brand" href="index.html" aria-label="Materia, página de inicio"><span class="brand-mark" aria-hidden="true">m</span> materia</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#tecnologias">Tecnologías</a>
+        <a href="index.html#impacto">Aplicaciones</a>
+        <a href="index.html#calculadora">Calculadora</a>
+        <a class="button nav-cta" href="resina.html">Siguiente: resina <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </nav>
+  </header>
+  <main id="contenido">
+    <nav class="breadcrumbs wrap" aria-label="Ruta de navegación">
+      <ol><li><a href="index.html">Inicio</a></li><li><a href="index.html#tecnologias">Tecnologías</a></li><li aria-current="page">FDM / FFF</li></ol>
+    </nav>
+    <section class="hero detail-hero wrap" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <div class="eyebrow">Extrusión de material</div>
+        <h1 id="page-title">FDM <em>/ FFF</em></h1>
+        <p>Un filamento termoplástico se calienta y se deposita siguiendo una trayectoria programada. Capa sobre capa, la máquina construye una pieza desde la base hasta su forma final.</p>
+        <div class="detail-meta" aria-label="Características principales">
+          <span>Filamento</span><span>Prototipos rápidos</span><span>Coste accesible</span>
+        </div>
+        <div class="hero-actions"><a class="button" href="#como-funciona">Cómo funciona <span class="arrow" aria-hidden="true">↓</span></a><a class="button button-light" href="resina.html">Ver siguiente tecnología</a></div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1631553127980-0d8e7a5a3b3d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Cabezal de impresora depositando filamento para construir un objeto" fetchpriority="high">
+        <div class="photo-label"><div><strong>Material que se deposita</strong><span>El termoplástico se enfría y solidifica por capas</span></div><span class="round-icon" aria-hidden="true">〰</span></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="como-funciona" aria-labelledby="process-title">
+      <div class="detail-content">
+        <article class="prose">
+          <div class="eyebrow">El proceso</div>
+          <h2 id="process-title">De una bobina a una pieza tridimensional.</h2>
+          <p>El software divide el modelo 3D en capas y genera las instrucciones para la impresora. Un motor empuja el filamento hacia una boquilla caliente; esta lo funde y lo deposita sobre la plataforma, donde se enfría. El cabezal y la plataforma se mueven para repetir el recorrido en cada capa.</p>
+          <p>Los voladizos pueden necesitar estructuras de soporte que se retiran después. La orientación de la pieza y la unión entre capas influyen en la resistencia y el acabado, así que conviene diseñar teniendo en cuenta la dirección de impresión.</p>
+          <h2>Materiales y usos habituales</h2>
+          <p>PLA se utiliza mucho para modelos y prototipos; PETG y ABS/ASA se eligen para otras necesidades de resistencia o temperatura, teniendo en cuenta las condiciones de impresión y la ventilación. La compatibilidad depende de la máquina y del fabricante del material.</p>
+          <p>Es una opción práctica para aprender, validar formas, crear útiles personalizados y fabricar piezas no críticas en series cortas.</p>
+          <div class="pros-cons">
+            <section aria-labelledby="fdm-pros"><h3 id="fdm-pros">Puntos fuertes</h3><ul><li>Máquinas y materiales muy extendidos.</li><li>Coste inicial generalmente moderado.</li><li>Amplia variedad de termoplásticos.</li></ul></section>
+            <section aria-labelledby="fdm-limits"><h3 id="fdm-limits">A tener en cuenta</h3><ul><li>Las líneas de capa suelen ser visibles.</li><li>Los soportes y la orientación afectan el acabado.</li><li>La resistencia puede variar entre ejes.</li></ul></section>
+          </div>
+        </article>
+        <aside class="detail-aside" aria-labelledby="fdm-glance">
+          <h2 id="fdm-glance">En un vistazo</h2>
+          <dl><dt>Material de partida</dt><dd>Filamento termoplástico</dd><dt>Cómo se forma</dt><dd>Extrusión y deposición por capas</dd><dt>Ideal para</dt><dd>Prototipos, modelos y útiles</dd><dt>Siglas</dt><dd>FDM y FFF describen procesos de extrusión similares.</dd></dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="next-title">
+      <div class="page-cta"><div><h2 id="next-title">¿Buscas más detalle?</h2><p>La fotopolimerización con resina puede reproducir detalles finos en piezas pequeñas.</p></div><a class="button" href="resina.html">Descubrir SLA y DLP <span class="arrow" aria-hidden="true">→</span></a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner wrap"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">m</span> materia</a><span>Guía introductoria de fabricación aditiva · 2026</span><div class="footer-links"><a href="index.html#tecnologias">Todas las tecnologías</a><a href="#contenido">Volver arriba</a></div></div></footer>
+</body>
+</html>

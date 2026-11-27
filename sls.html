@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Aprende cómo funciona SLS, la fusión selectiva por láser de polvo polimérico, sus materiales, ventajas y aplicaciones.">
+  <title>SLS — Materia, guía de impresión 3D</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="header">
+    <nav class="nav wrap" aria-label="Navegación principal">
+      <a class="brand" href="index.html" aria-label="Materia, página de inicio"><span class="brand-mark" aria-hidden="true">m</span> materia</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#tecnologias">Tecnologías</a>
+        <a href="index.html#impacto">Aplicaciones</a>
+        <a href="index.html#calculadora">Calculadora</a>
+        <a class="button nav-cta" href="metal.html">Siguiente: metal <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </nav>
+  </header>
+  <main id="contenido">
+    <nav class="breadcrumbs wrap" aria-label="Ruta de navegación">
+      <ol><li><a href="index.html">Inicio</a></li><li><a href="index.html#tecnologias">Tecnologías</a></li><li aria-current="page">SLS</li></ol>
+    </nav>
+    <section class="hero detail-hero wrap" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <div class="eyebrow">Fusión de lecho de polvo polimérico</div>
+        <h1 id="page-title"><em>SLS</em></h1>
+        <p>Un láser fusiona selectivamente partículas de polímero en un lecho de polvo. El propio polvo que rodea la pieza ayuda a sostener sus formas mientras se construyen las capas.</p>
+        <div class="detail-meta" aria-label="Características principales"><span>Polvo de polímero</span><span>Geometrías complejas</span><span>Series cortas</span></div>
+        <div class="hero-actions"><a class="button" href="#como-funciona">Cómo funciona <span class="arrow" aria-hidden="true">↓</span></a><a class="button button-light" href="metal.html">Ver siguiente tecnología</a></div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Trabajo de fabricación y desarrollo en un entorno tecnológico" fetchpriority="high">
+        <div class="photo-label"><div><strong>Polvo convertido en forma</strong><span>El láser fusiona cada sección del diseño</span></div><span class="round-icon" aria-hidden="true">⠿</span></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="como-funciona" aria-labelledby="process-title">
+      <div class="detail-content">
+        <article class="prose">
+          <div class="eyebrow">El proceso</div>
+          <h2 id="process-title">La pieza crece dentro de un lecho de polvo.</h2>
+          <p>Una capa fina de polvo polimérico se extiende sobre la plataforma de construcción. Un láser recorre las zonas definidas por el modelo y fusiona las partículas. La plataforma desciende, se distribuye una nueva capa y el proceso se repite hasta terminar la pieza.</p>
+          <p>El polvo no fusionado rodea y sostiene la geometría, por lo que normalmente no hacen falta soportes impresos aparte. Al finalizar, se deja enfriar la cámara, se extraen las piezas y se recupera o acondiciona el polvo según las especificaciones del sistema.</p>
+          <h2>¿Qué puede fabricarse?</h2>
+          <p>El nailon, especialmente PA 12 y PA 11, es habitual; también existen polvos cargados y formulaciones con propiedades específicas. El SLS se utiliza para carcasas, conductos, piezas funcionales, prototipos y lotes pequeños, donde el diseño complejo o la consolidación de componentes puede resultar útil.</p>
+          <div class="pros-cons">
+            <section aria-labelledby="sls-pros"><h3 id="sls-pros">Puntos fuertes</h3><ul><li>Libertad para anidar varias piezas en el volumen de fabricación.</li><li>Geometrías complejas sin soportes impresos dedicados.</li><li>Piezas funcionales en polímeros técnicos.</li></ul></section>
+            <section aria-labelledby="sls-limits"><h3 id="sls-limits">A tener en cuenta</h3><ul><li>Superficie generalmente granulada.</li><li>Enfriamiento y retirada del polvo requieren tiempo.</li><li>Equipos y operación más especializados que FDM.</li></ul></section>
+          </div>
+        </article>
+        <aside class="detail-aside" aria-labelledby="sls-glance">
+          <h2 id="sls-glance">En un vistazo</h2>
+          <dl><dt>Material de partida</dt><dd>Polvo de polímero, como nailon</dd><dt>Fuente de energía</dt><dd>Láser</dd><dt>Ideal para</dt><dd>Piezas funcionales y lotes de geometría compleja</dd><dt>Soportes</dt><dd>El polvo circundante sostiene la pieza durante la fabricación.</dd></dl>
+        </aside>
+      </div>
+    </section>
+    <section class="section wrap" aria-labelledby="next-title"><div class="page-cta"><div><h2 id="next-title">¿Tu proyecto necesita metal?</h2><p>La fusión de lecho de polvo metálico puede producir componentes densos y complejos.</p></div><a class="button" href="metal.html">Descubrir LPBF <span class="arrow" aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner wrap"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">m</span> materia</a><span>Guía introductoria de fabricación aditiva · 2026</span><div class="footer-links"><a href="index.html#tecnologias">Todas las tecnologías</a><a href="#contenido">Volver arriba</a></div></div></footer>
+</body>
+</html>
